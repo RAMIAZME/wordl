@@ -1,1 +1,1 @@
-if u only want the application download the zip file and run the application
+if u only want the application download the zip folder and run the exe file
